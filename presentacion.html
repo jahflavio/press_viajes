@@ -1,0 +1,332 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plan de Medios Digitales 2025 - Viajes Premium</title>
+    <style>
+        :root {
+            --primary-color: #0056b3;
+            --dark-primary: #003366;
+            --light-gray: #F8F9FA;
+            --medium-gray: #DEE2E6;
+            --dark-gray: #343A40;
+            --text-color: #212529;
+        }
+
+        body { 
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; 
+            margin: 0; 
+            padding: 0; 
+            background-color: var(--light-gray); 
+            color: var(--text-color); 
+            font-size: 18px;
+            line-height: 1.7;
+        }
+
+        .presentation-container { 
+            max-width: 960px; 
+            margin: 40px auto; 
+            padding: 20px; 
+            background-color: #FFFFFF; 
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08); 
+            border-radius: 10px; 
+            border: 1px solid var(--medium-gray);
+        }
+
+        .slide { 
+            display: none; 
+            padding: 30px 50px 50px 50px; 
+            animation: fadeIn 0.6s; 
+        }
+
+        .slide.active { 
+            display: block; 
+        }
+
+        .slide h1, .slide h2 { 
+            color: var(--dark-primary); 
+            font-weight: 700;
+        }
+
+        .slide h1 { 
+            font-size: 2.8em; 
+            text-align: center; 
+            margin-bottom: 20px;
+        }
+
+        .slide h2 { 
+            font-size: 2em; 
+            border-bottom: 3px solid var(--primary-color); 
+            padding-bottom: 15px; 
+            margin-top: 30px;
+            margin-bottom: 30px;
+        }
+
+        ul { 
+            list-style-type: none; 
+            padding-left: 0; 
+            margin-top: 25px;
+        }
+
+        li { 
+            background-color: #FDFDFD; 
+            border-left: 6px solid var(--primary-color); 
+            margin-bottom: 18px; 
+            padding: 20px 25px; 
+            font-size: 1.05em;
+            border-radius: 0 8px 8px 0;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+        }
+
+        li strong { 
+            color: var(--dark-primary);
+            font-weight: 600;
+        }
+
+        p { 
+            font-size: 1.1em; 
+            color: var(--dark-gray);
+            margin-bottom: 1.5em;
+        }
+
+        .navigation { 
+            text-align: center; 
+            margin-top: 20px;
+            padding: 20px;
+            border-top: 1px solid var(--medium-gray);
+        }
+
+        .nav-button { 
+            background-color: var(--primary-color); 
+            color: white; 
+            border: none; 
+            padding: 14px 30px; 
+            font-size: 1em; 
+            font-weight: 600;
+            border-radius: 8px; 
+            cursor: pointer; 
+            transition: all 0.3s ease; 
+            margin: 0 10px; 
+        }
+
+        .nav-button:hover { 
+            background-color: var(--dark-primary);
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .nav-button:disabled { 
+            background-color: #B0C4DE; 
+            cursor: not-allowed; 
+            transform: none;
+            box-shadow: none;
+        }
+
+        #slide-counter { 
+            font-size: 1em; 
+            color: #6C757D;
+            display: inline-block;
+            width: 120px;
+        }
+
+        @keyframes fadeIn { 
+            from { opacity: 0; transform: translateY(10px); } 
+            to { opacity: 1; transform: translateY(0); } 
+        }
+    </style>
+    <style media="print">
+        /* Force browsers to print background colors and images */
+        * {
+            -webkit-print-color-adjust: exact !important;
+            print-color-adjust: exact !important;
+        }
+
+        @page {
+            size: landscape;
+            margin: 0.5cm; /* Reduced margin for more space */
+        }
+
+        body {
+            font-size: 11pt;
+            background-color: var(--light-gray);
+        }
+
+        .presentation-container {
+            box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+            border: 1px solid var(--medium-gray);
+            margin: 0;
+            padding: 20px;
+            width: 100%;
+            max-width: 100%;
+            border-radius: 10px;
+            background-color: #FFFFFF;
+        }
+
+        .slide {
+            display: block !important;
+            page-break-after: always;
+            padding: 30px 50px 50px 50px;
+            border-bottom: none;
+            animation: none;
+        }
+
+        .slide:last-of-type {
+            page-break-after: avoid;
+        }
+
+        .navigation {
+            display: none; /* Keep this hidden */
+        }
+
+        h2 {
+            border-bottom: 3px solid var(--primary-color) !important;
+        }
+
+        li {
+            background-color: #FDFDFD !important;
+            border-left: 6px solid var(--primary-color) !important;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.05) !important;
+            border: none; 
+            border-left: 6px solid var(--primary-color) !important;
+        }
+    </style>
+</head>
+<body>
+
+<div class="presentation-container">
+
+    <!-- Slide 1: Título -->
+    <div class="slide active" id="slide-1">
+        <h1 style="font-size: 3em; color: #003366;">Plan de Optimización de Medios Digitales 2025</h1>
+        <p style="text-align: center; font-size: 1.5em; color: #495057;">Viajes Premium</p>
+        <p style="text-align: center; margin-top: 50px;">Una propuesta para un crecimiento sostenible y rentable.</p>
+    </div>
+
+    <!-- Slide 2: El Problema -->
+    <div class="slide" id="slide-2">
+        <h2>El Desafío Actual</h2>
+        <p>Nuestra estrategia de marketing digital presenta dos grandes áreas de oportunidad:</p>
+        <ul>
+            <li><strong>Alto Costo por Adquisición (CPA):</strong> Dependemos excesivamente de la publicidad pagada, lo que encarece la captación de cada nuevo cliente potencial.</li>
+            <li><strong>Bajo Retorno a Largo Plazo:</strong> No estamos construyendo activos de marketing propios. "Alquilamos" la atención del público en lugar de "poseerla".</li>
+        </ul>
+        <p><strong>El objetivo:</strong> Reducir el CPA en un 40% y aumentar los leads orgánicos en un 60% en 12 meses.</p>
+    </div>
+
+    <!-- Slide 3: La Estrategia -->
+    <div class="slide" id="slide-3">
+        <h2>Nuestra Nueva Estrategia: Invertir, no Gastar</h2>
+        <p>Proponemos un cambio de mentalidad: pasar de un modelo de gasto publicitario a uno de <strong>inversión en un ecosistema digital propio</strong>. La meta es atraer, nutrir y convertir a nuestro cliente ideal de forma orgánica y sostenible.</p>
+        <p>Lo haremos a través de 4 pilares de acción:</p>
+        <ul>
+            <li><strong>Pilar 1:</strong> Optimización de Campañas de Pago (SEM)</li>
+            <li><strong>Pilar 2:</strong> Inversión en SEO y Marketing de Contenidos</li>
+            <li><strong>Pilar 3:</strong> Creación de una Comunidad en Redes Sociales</li>
+            <li><strong>Pilar 4:</strong> Automatización y Nutrición de Leads por Email</li>
+        </ul>
+    </div>
+
+    <!-- Slide 4: Pilar 1 - SEM -->
+    <div class="slide" id="slide-4">
+        <h2>Pilar 1: Optimización de SEM (Resultados a Corto Plazo)</h2>
+        <ul>
+            <li><strong>Palabras Clave de Intención:</strong> Abandonar términos genéricos y enfocarnos en búsquedas específicas de alto valor (long-tail).</li>
+            <li><strong>Audiencias Inteligentes:</strong> Usar la IA de Google (Performance Max) y nuestros propios datos para encontrar perfiles similares a nuestros mejores clientes.</li>
+            <li><strong>Mensaje de Valor:</strong> Comunicar exclusividad y servicio personalizado en nuestros anuncios, no solo destinos.</li>
+        </ul>
+    </div>
+
+    <!-- Slide 5: Pilar 2 - SEO -->
+    <div class="slide" id="slide-5">
+        <h2>Pilar 2: SEO y Contenidos (Resultados a Largo Plazo)</h2>
+        <ul>
+            <li><strong>Convertirnos en la Referencia:</strong> Crear un blog con guías de viaje, reseñas de experiencias y consejos de expertos que nos posicione como líderes de opinión.</li>
+            <li><strong>Contenido de Autoridad (E-E-A-T):</strong> Demostrar experiencia real para ganar la confianza de Google y de los usuarios.</li>
+            <li><strong>Optimización Técnica:</strong> Garantizar una web rápida, móvil y segura como base de toda la estrategia.</li>
+        </ul>
+    </div>
+
+    <!-- Slide 6: Pilar 3 - Redes Sociales -->
+    <div class="slide" id="slide-6">
+        <h2>Pilar 3: Redes Sociales como Club Exclusivo</h2>
+        <ul>
+            <li><strong>Inspiración Visual:</strong> Usar Instagram y Pinterest para mostrar la magia de nuestros destinos con contenido de altísima calidad.</li>
+            <li><strong>Autenticidad en Video:</strong> Crear Reels y TikToks que cuenten historias y muestren experiencias reales.</li>
+            <li><strong>Comunidad sobre Audiencia:</strong> Fomentar la interacción y el contenido generado por nuestros propios clientes para construir una comunidad leal.</li>
+        </ul>
+    </div>
+
+    <!-- Slide 7: Pilar 4 - Email Marketing -->
+    <div class="slide" id="slide-7">
+        <h2>Pilar 4: Email Marketing Inteligente</h2>
+        <ul>
+            <li><strong>Segmentación Precisa:</strong> Enviar el mensaje correcto a la persona correcta, clasificando a nuestros contactos por sus intereses y comportamiento.</li>
+            <li><strong>Nutrición Automatizada:</strong> Crear secuencias de correos que guíen al cliente potencial desde el interés inicial hasta la reserva, de forma automática y personalizada.</li>
+        </ul>
+    </div>
+
+    <!-- Slide 8: KPIs -->
+    <div class="slide" id="slide-8">
+        <h2>¿Cómo Mediremos el Éxito?</h2>
+        <p>Nos enfocaremos en métricas que importan para el negocio:</p>
+        <ul>
+            <li><strong>Costo por Lead Cualificado (CPL):</strong> ¿Cuánto nos cuesta un cliente potencial realmente interesado?</li>
+            <li><strong>Leads Orgánicos:</strong> ¿Cuántos clientes llegan a nosotros sin pagar por publicidad?</li>
+            <li><strong>Tasa de Conversión:</strong> ¿Qué porcentaje de leads se convierten en clientes?</li>
+            <li><strong>Tasa de Engagement:</strong> ¿Qué tan conectada está nuestra comunidad con la marca?</li>
+        </ul>
+    </div>
+
+    <!-- Slide 9: Próximos Pasos -->
+    <div class="slide" id="slide-9">
+        <h2>Próximos Pasos</h2>
+        <p>Proponemos un plan de implementación por fases:</p>
+        <ul>
+            <li><strong>Fase 1 (Meses 1-3):</strong> Auditoría y optimización de SEM. Inicio de la estrategia de contenidos.</li>
+            <li><strong>Fase 2 (Meses 4-12):</strong> Ejecución completa del plan de contenidos, redes y email.</li>
+            <li><strong>Continuo:</strong> Medición y ajuste mensual para garantizar el cumplimiento de los objetivos.</li>
+        </ul>
+        <h2 style="margin-top: 40px; text-align: center;">Gracias</h2>
+    </div>
+
+    <div class="navigation">
+        <button id="prevBtn" class="nav-button">Anterior</button>
+        <span id="slide-counter"></span>
+        <button id="nextBtn" class="nav-button">Siguiente</button>
+    </div>
+
+</div>
+
+<script>
+    let currentSlide = 1;
+    const slides = document.querySelectorAll('.slide');
+    const totalSlides = slides.length;
+    const prevBtn = document.getElementById('prevBtn');
+    const nextBtn = document.getElementById('nextBtn');
+    const slideCounter = document.getElementById('slide-counter');
+
+    function showSlide(n) {
+        slides.forEach(slide => slide.classList.remove('active'));
+        document.getElementById(`slide-${n}`).classList.add('active');
+        slideCounter.textContent = `Página ${n} de ${totalSlides}`;
+        
+        prevBtn.disabled = (n === 1);
+        nextBtn.disabled = (n === totalSlides);
+    }
+
+    function changeSlide(n) {
+        currentSlide += n;
+        showSlide(currentSlide);
+    }
+
+    prevBtn.addEventListener('click', () => changeSlide(-1));
+    nextBtn.addEventListener('click', () => changeSlide(1));
+
+    // Inicializar
+    showSlide(currentSlide);
+</script>
+
+</body>
+</html>
